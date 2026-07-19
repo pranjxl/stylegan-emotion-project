@@ -1,0 +1,32 @@
+# ── Heavy Model Weights & Latent Vectors ──
+pretrained/
+data/
+models/
+*.pt
+*.pth
+*.pkl
+*.npy
+
+# ── Generated Outputs ──
+output_images/
+*.gif
+*.mp4
+
+# ── Python Cache & Environments ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# ── OS Generated Files ──
+.DS_Store
+Thumbs.db
+*.jpg
+*.png
+*.jpeg

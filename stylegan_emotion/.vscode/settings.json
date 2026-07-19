@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./pixel2style2pixel"
+    ]
+}
